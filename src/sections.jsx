@@ -528,7 +528,7 @@ const Footer = () => (
       </div>
       <FooterCol title="Product" links={[["The Composer", "#composer"], ["Features", "#features"], ["Workflow", "#workflow"], ["Pricing", "#pricing"]]} />
       <FooterCol title="App" links={[["Sign in", "https://app.aiomnipost.com/login"], ["Create account", "https://app.aiomnipost.com/signup"], ["Status", "#"]]} />
-      <FooterCol title="Legal" links={[["Privacy", "#"], ["Terms", "#"], ["Contact", "mailto:hello@aiomnipost.com"]]} />
+      <FooterCol title="Legal" links={[["Privacy", "privacy.html"], ["Terms", "terms.html"], ["Contact", "mailto:hello@aiomnipost.com"]]} />
     </div>
     <div className="container" style={{
       marginTop: 56, paddingTop: 24, borderTop: "1px solid var(--line)",
