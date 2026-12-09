@@ -3,10 +3,10 @@
 > AI OmniPost turns one brief into a month of on-brand social media posts, with images and short videos, written for each channel: Facebook, Instagram, LinkedIn and TikTok. The customer approves; AI OmniPost publishes. 30-day free trial, no credit card. Made by TekOmni LLC.
 
 ## Pages
-- [Product](https://www.aiomnipost.com/editorial.html)
+- [Product](https://www.aiomnipost.com/editorial)
 - [Create an account](https://app.aiomnipost.com/signup)
-- [Privacy policy](https://www.aiomnipost.com/privacy.html)
-- [Terms of service](https://www.aiomnipost.com/terms.html)
+- [Privacy policy](https://www.aiomnipost.com/privacy)
+- [Terms of service](https://www.aiomnipost.com/terms)
 
 ## Contact
 - hello@aiomnipost.com
